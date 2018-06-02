@@ -1,4 +1,4 @@
-### 翻译流程
+### [翻译流程](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B)
 
 1. [翻译流程总览](#) 
 2. [如何推荐英文原文](#)
