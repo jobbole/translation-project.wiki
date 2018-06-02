@@ -1,9 +1,10 @@
 ### [翻译流程](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B)
 
-1. [翻译流程总览](#) 
-2. [如何推荐英文原文](#)
-3. [翻译与提交](#)
-4. [校对与发布](#)
+1. [翻译流程总览](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B#1%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B%E6%80%BB%E8%A7%88
+) 
+2. [如何推荐英文原文](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B#2%E5%A6%82%E4%BD%95%E6%8E%A8%E8%8D%90%E8%8B%B1%E6%96%87%E5%8E%9F%E6%96%87a1)
+3. [翻译与提交](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B#3%E5%A6%82%E4%BD%95%E8%AE%A4%E9%A2%86%E7%BF%BB%E8%AF%91%E5%B9%B6%E6%8F%90%E4%BA%A4b1-to-do)
+4. [校对与发布](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B#4%E6%A0%A1%E5%AF%B9%E4%B8%8E%E5%8F%91%E5%B8%83)
 5. [排版指南](#)
 6. [文章来源](#)
 
