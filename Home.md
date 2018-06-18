@@ -7,7 +7,7 @@
 4. [校对与发布](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B#4%E6%A0%A1%E5%AF%B9%E4%B8%8E%E5%8F%91%E5%B8%83)
 5. [在线编辑器的使用]()
 6. [排版指南](#)
-7. [文章来源](#)
+7. [文章来源](https://github.com/jobbole/translation-warehouse/wiki/%E6%96%87%E7%AB%A0%E6%9D%A5%E6%BA%90&%E6%8E%A8%E8%8D%90%E7%B4%A0%E6%9D%90)
 
 ***
 
