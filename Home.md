@@ -2,6 +2,8 @@
 
 ### [*翻译流程](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B)
 
+**一句话概括**：在带有`To-do`标签的issue中选择感兴趣的文章，回复【认领翻译】并修改标签为`in progress`来认领。克隆仓库，创建#<issue number>+文章标题的分支，开始翻译。完成后，向本仓库的trans分支发起pull request，进入校对流程。在pr列表中，进行校对。
+
 1. [翻译流程总览](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B#1%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B%E6%80%BB%E8%A7%88
 ) 
 2. [如何推荐英文原文](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B#2%E5%A6%82%E4%BD%95%E6%8E%A8%E8%8D%90%E8%8B%B1%E6%96%87%E5%8E%9F%E6%96%87a1)
