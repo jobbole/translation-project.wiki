@@ -3,7 +3,7 @@
 ### [*翻译流程](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B)
 
 **一句话概括**：
-1. 在带有`To-do`标签的issue中选择感兴趣的文章，回复【认领翻译】并修改标签为`in progress`来认领。
+1. 在带有`To-do`标签的issue中选择感兴趣的文章，回复【认领翻译】并@hanxiaomax来认领。
 2. 克隆仓库，创建`#+<issue number>+文章标题`的分支，开始翻译。完成后，向本仓库的trans分支发起pull request，进入校对流程。
 3. 在pr列表中，进行校对。
 
