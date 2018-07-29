@@ -8,6 +8,8 @@
 3. 在pr列表中，回复【认领翻译】进行校对。
 
 视频教程：[http://www.bilibili.com/video/av27999596/](http://www.bilibili.com/video/av27999596/)
+
+
 -----
 
 1. [翻译流程总览](https://github.com/jobbole/translation-warehouse/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B#1%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B%E6%80%BB%E8%A7%88
