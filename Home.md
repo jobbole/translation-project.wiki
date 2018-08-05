@@ -31,7 +31,7 @@
 
 1. [积分获取与兑换](https://github.com/jobbole/translation-warehouse/wiki/%E5%A5%96%E5%8A%B1%E6%9C%BA%E5%88%B6)
 2. [礼品列表](#)(制定中，欢迎推荐)
-
+3. [译者积分表](https://github.com/jobbole/translation-project/blob/trans/credit.md)
 
 ***
 
