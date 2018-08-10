@@ -4,7 +4,7 @@
 
 **一句话概括**：
 1. 在带有`To-do`标签的issue中选择感兴趣的文章，回复【认领翻译】并@hanxiaomax来认领。
-2. 克隆仓库，创建`#+<issue number>+文章标题`的分支，开始翻译。完成后，向本仓库的trans分支发起pull request，进入校对流程。
+2. 克隆仓库，创建`#+<issue number>+文章英文标题`的分支，开始翻译。完成后，向本仓库的trans分支发起pull request，进入校对流程。
 3. 在pr列表中，回复【认领翻译】进行校对。
 
 视频教程：[http://www.bilibili.com/video/av27999596/](http://www.bilibili.com/video/av27999596/)
